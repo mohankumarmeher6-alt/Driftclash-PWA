@@ -27,7 +27,7 @@ jobs:
         with:
           node-version: 22
       - name: Extract app project
-        run: unzip -q Driftclash-PWA-v3.zip -d app
+        run: unzip -q Driftclash-PWA-v4.zip -d app
       - name: Install dependencies and build app
         working-directory: app
         run: |

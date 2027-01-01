@@ -1,5 +1,4 @@
 name: Build and deploy Driftclash
-
 on:
   push:
     branches: [main]
@@ -22,13 +21,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 22
-          cache: npm
-          cache-dependency-path: app/package-lock.json
       - name: Extract app project
         run: unzip -q Driftclash-PWA.zip -d app
       - name: Install dependencies and build app
